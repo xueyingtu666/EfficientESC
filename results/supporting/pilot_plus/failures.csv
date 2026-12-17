@@ -1,0 +1,2 @@
+"scenario_id","replication_id","method","n_obs","b","pilot_multiplier","n_pilot","n_main","A_selected","p0","p1","tau_truth","main_estimate","pilot_estimate","plus_weight","tau_hat","status","source","observational_seed","pilot_seed","plus_pilot_fold_seed","inference_available","error_message","warning_messages"
+"pilot_c1_n00500",4162,"EfficientESC+",500,625,1,61,545,"{1}",0.837315558750003,0.340063344336063,2.225,2.36652409951359,,0.100660066006601,,"error","new_pilot_fit",1826281427,1826386156,352998979,FALSE,"Treatment arm 1 is too small in a training fold.",""

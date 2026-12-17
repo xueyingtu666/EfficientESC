@@ -1,0 +1,181 @@
+series,id,n,value,normalized_variance,variance_mcse,n_success,n_failed,source_series,label
+method,EfficientESC+,500,20.5078912013056,20.5078912013056,0.415414983008284,5000,0,parent_simulation,EfficientESC+
+method,full_budget_A1_balanced,500,25.9003268389769,25.9003268389769,0.560249952198925,5000,0,parent_simulation,full_budget_A1_balanced
+method,full_budget_A12_balanced,500,19.7334389408136,19.7334389408136,0.393057223776756,5000,0,parent_simulation,full_budget_A12_balanced
+method,full_budget_A123_balanced,500,22.9510156090471,22.9510156090471,0.472699789466243,5000,0,parent_simulation,full_budget_A123_balanced
+method,learned_EfficientESC,500,26.3390228514223,26.3390228514223,0.538877190264109,5000,0,parent_simulation,learned_EfficientESC
+method,EfficientESC+,1000,17.6668193625439,17.6668193625439,0.343077766840132,5000,0,parent_simulation,EfficientESC+
+method,full_budget_A1_balanced,1000,22.5179835969509,22.5179835969509,0.452164985527941,5000,0,parent_simulation,full_budget_A1_balanced
+method,full_budget_A12_balanced,1000,17.5958934683061,17.5958934683061,0.358248231718719,5000,0,parent_simulation,full_budget_A12_balanced
+method,full_budget_A123_balanced,1000,19.4304586995838,19.4304586995838,0.397451663471062,5000,0,parent_simulation,full_budget_A123_balanced
+method,learned_EfficientESC,1000,21.4920646103544,21.4920646103544,0.413555269998191,5000,0,parent_simulation,learned_EfficientESC
+method,EfficientESC+,1500,16.8344053548522,16.8344053548522,0.332566714479152,5000,0,parent_simulation,EfficientESC+
+method,full_budget_A1_balanced,1500,20.5842088091797,20.5842088091797,0.419891659583347,5000,0,parent_simulation,full_budget_A1_balanced
+method,full_budget_A12_balanced,1500,17.4884818051637,17.4884818051637,0.34781397465109,5000,0,parent_simulation,full_budget_A12_balanced
+method,full_budget_A123_balanced,1500,19.0210855688244,19.0210855688244,0.378122692877998,5000,0,parent_simulation,full_budget_A123_balanced
+method,learned_EfficientESC,1500,19.603821202729,19.603821202729,0.392439870477318,5000,0,parent_simulation,learned_EfficientESC
+method,EfficientESC+,2000,16.8459463425463,16.8459463425463,0.340960638381868,5000,0,parent_simulation,EfficientESC+
+method,full_budget_A1_balanced,2000,21.8462830978779,21.8462830978779,0.43552797386587,5000,0,parent_simulation,full_budget_A1_balanced
+method,full_budget_A12_balanced,2000,17.7295573402089,17.7295573402089,0.360430926396418,5000,0,parent_simulation,full_budget_A12_balanced
+method,full_budget_A123_balanced,2000,19.5714938134547,19.5714938134547,0.392999255436125,5000,0,parent_simulation,full_budget_A123_balanced
+method,learned_EfficientESC,2000,19.216562261723,19.216562261723,0.387295929401067,5000,0,parent_simulation,learned_EfficientESC
+method,EfficientESC+,2500,15.8803628033199,15.8803628033199,0.323179775722467,5000,0,parent_simulation,EfficientESC+
+method,full_budget_A1_balanced,2500,20.7847812078956,20.7847812078956,0.410130032478458,5000,0,parent_simulation,full_budget_A1_balanced
+method,full_budget_A12_balanced,2500,16.8102548555791,16.8102548555791,0.342286806159878,5000,0,parent_simulation,full_budget_A12_balanced
+method,full_budget_A123_balanced,2500,18.5523028018988,18.5523028018988,0.378289616756989,5000,0,parent_simulation,full_budget_A123_balanced
+method,learned_EfficientESC,2500,18.2770123206206,18.2770123206206,0.36745230911216,5000,0,parent_simulation,learned_EfficientESC
+method,EfficientESC+,3000,16.1083058825156,16.1083058825156,0.308397365954829,5000,0,parent_simulation,EfficientESC+
+method,full_budget_A1_balanced,3000,20.8079351629019,20.8079351629019,0.417583383225248,5000,0,parent_simulation,full_budget_A1_balanced
+method,full_budget_A12_balanced,3000,17.6661873261234,17.6661873261234,0.343790317840998,5000,0,parent_simulation,full_budget_A12_balanced
+method,full_budget_A123_balanced,3000,19.1052212592919,19.1052212592919,0.368310468899993,5000,0,parent_simulation,full_budget_A123_balanced
+method,learned_EfficientESC,3000,18.3717275227851,18.3717275227851,0.354986085576662,5000,0,parent_simulation,learned_EfficientESC
+method,EfficientESC+,3500,15.7154749543355,15.7154749543355,0.307230924092614,5000,0,parent_simulation,EfficientESC+
+method,full_budget_A1_balanced,3500,20.0009149936643,20.0009149936643,0.403622764958463,5000,0,parent_simulation,full_budget_A1_balanced
+method,full_budget_A12_balanced,3500,16.7400851658182,16.7400851658182,0.336826734448555,5000,0,parent_simulation,full_budget_A12_balanced
+method,full_budget_A123_balanced,3500,18.4018971851766,18.4018971851766,0.367262687950107,5000,0,parent_simulation,full_budget_A123_balanced
+method,learned_EfficientESC,3500,17.6752964852751,17.6752964852751,0.345651089668315,5000,0,parent_simulation,learned_EfficientESC
+method,EfficientESC+,4000,15.8730482970461,15.8730482970461,0.302300551083937,5000,0,parent_simulation,EfficientESC+
+method,full_budget_A1_balanced,4000,20.0254657792809,20.0254657792809,0.384419794420982,5000,0,parent_simulation,full_budget_A1_balanced
+method,full_budget_A12_balanced,4000,16.7619036365437,16.7619036365437,0.330530044991346,5000,0,parent_simulation,full_budget_A12_balanced
+method,full_budget_A123_balanced,4000,18.3111531105325,18.3111531105325,0.366223345734975,5000,0,parent_simulation,full_budget_A123_balanced
+method,learned_EfficientESC,4000,17.4403098211146,17.4403098211146,0.340144709840272,5000,0,parent_simulation,learned_EfficientESC
+method,EfficientESC+,4500,15.9084737370308,15.9084737370308,0.317072114532308,5000,0,parent_simulation,EfficientESC+
+method,full_budget_A1_balanced,4500,20.1065026893299,20.1065026893299,0.398315547360865,5000,0,parent_simulation,full_budget_A1_balanced
+method,full_budget_A12_balanced,4500,16.470811914099,16.470811914099,0.325498688687903,5000,0,parent_simulation,full_budget_A12_balanced
+method,full_budget_A123_balanced,4500,17.9521412337624,17.9521412337624,0.352349614094267,5000,0,parent_simulation,full_budget_A123_balanced
+method,learned_EfficientESC,4500,17.4806603616032,17.4806603616032,0.348890644176894,5000,0,parent_simulation,learned_EfficientESC
+method,EfficientESC+,5000,15.0178435465523,15.0178435465523,0.304493509962126,5000,0,parent_simulation,EfficientESC+
+method,full_budget_A1_balanced,5000,20.2853175290273,20.2853175290273,0.399487058930819,5000,0,parent_simulation,full_budget_A1_balanced
+method,full_budget_A12_balanced,5000,16.5647300179748,16.5647300179748,0.327784399783362,5000,0,parent_simulation,full_budget_A12_balanced
+method,full_budget_A123_balanced,5000,18.1974429504021,18.1974429504021,0.357712480506548,5000,0,parent_simulation,full_budget_A123_balanced
+method,learned_EfficientESC,5000,16.6634530481089,16.6634530481089,0.337890977646772,5000,0,parent_simulation,learned_EfficientESC
+method,EfficientESC+,5500,15.3070418972569,15.3070418972569,0.307119312024461,5000,0,parent_simulation,EfficientESC+
+method,full_budget_A1_balanced,5500,19.5906122277528,19.5906122277528,0.401133669742194,5000,0,parent_simulation,full_budget_A1_balanced
+method,full_budget_A12_balanced,5500,16.4136025804483,16.4136025804483,0.327973989923349,5000,0,parent_simulation,full_budget_A12_balanced
+method,full_budget_A123_balanced,5500,17.9516135934051,17.9516135934051,0.355221884485139,5000,0,parent_simulation,full_budget_A123_balanced
+method,learned_EfficientESC,5500,16.9430203097125,16.9430203097125,0.339217341844922,5000,0,parent_simulation,learned_EfficientESC
+method,EfficientESC+,6000,15.5912962406686,15.5912962406686,0.314539083545883,5000,0,parent_simulation,EfficientESC+
+method,full_budget_A1_balanced,6000,19.3278048262413,19.3278048262413,0.384887615468174,5000,0,parent_simulation,full_budget_A1_balanced
+method,full_budget_A12_balanced,6000,16.4626617069028,16.4626617069028,0.334657129744477,5000,0,parent_simulation,full_budget_A12_balanced
+method,full_budget_A123_balanced,6000,17.980254597456,17.980254597456,0.376080589894462,5000,0,parent_simulation,full_budget_A123_balanced
+method,learned_EfficientESC,6000,17.2200144390892,17.2200144390892,0.349677499819209,5000,0,parent_simulation,learned_EfficientESC
+method,EfficientESC+,6500,15.5988123002621,15.5988123002621,0.309381182205797,5000,0,parent_simulation,EfficientESC+
+method,full_budget_A1_balanced,6500,19.8209883054791,19.8209883054791,0.386476904683115,5000,0,parent_simulation,full_budget_A1_balanced
+method,full_budget_A12_balanced,6500,17.1038051041951,17.1038051041951,0.333863216835515,5000,0,parent_simulation,full_budget_A12_balanced
+method,full_budget_A123_balanced,6500,18.6612471824612,18.6612471824612,0.358828084897326,5000,0,parent_simulation,full_budget_A123_balanced
+method,learned_EfficientESC,6500,17.0035637902356,17.0035637902356,0.345063150930879,5000,0,parent_simulation,learned_EfficientESC
+method,EfficientESC+,7000,15.6269694105483,15.6269694105483,0.310775730336532,5000,0,parent_simulation,EfficientESC+
+method,full_budget_A1_balanced,7000,20.4929034453868,20.4929034453868,0.406108460992422,5000,0,parent_simulation,full_budget_A1_balanced
+method,full_budget_A12_balanced,7000,16.9446382518279,16.9446382518279,0.34927733480368,5000,0,parent_simulation,full_budget_A12_balanced
+method,full_budget_A123_balanced,7000,18.3915613171512,18.3915613171512,0.379509585674981,5000,0,parent_simulation,full_budget_A123_balanced
+method,learned_EfficientESC,7000,17.0273748191512,17.0273748191512,0.34052592932989,5000,0,parent_simulation,learned_EfficientESC
+method,EfficientESC+,7500,15.2580062367938,15.2580062367938,0.305363757813081,5000,0,parent_simulation,EfficientESC+
+method,full_budget_A1_balanced,7500,19.9951721725444,19.9951721725444,0.401246814141852,5000,0,parent_simulation,full_budget_A1_balanced
+method,full_budget_A12_balanced,7500,16.8415493853376,16.8415493853376,0.330794651498991,5000,0,parent_simulation,full_budget_A12_balanced
+method,full_budget_A123_balanced,7500,18.1397445063025,18.1397445063025,0.355379337976052,5000,0,parent_simulation,full_budget_A123_balanced
+method,learned_EfficientESC,7500,16.6495862493072,16.6495862493072,0.334840653306757,5000,0,parent_simulation,learned_EfficientESC
+method,EfficientESC+,8000,15.381104347292,15.381104347292,0.30475295336158,5000,0,parent_simulation,EfficientESC+
+method,full_budget_A1_balanced,8000,19.4905621145933,19.4905621145933,0.407884168202533,5000,0,parent_simulation,full_budget_A1_balanced
+method,full_budget_A12_balanced,8000,16.38173194603,16.38173194603,0.324933169395403,5000,0,parent_simulation,full_budget_A12_balanced
+method,full_budget_A123_balanced,8000,18.0703748491516,18.0703748491516,0.360890404645182,5000,0,parent_simulation,full_budget_A123_balanced
+method,learned_EfficientESC,8000,16.6352080912537,16.6352080912537,0.31831068402994,5000,0,parent_simulation,learned_EfficientESC
+method,EfficientESC+,8500,15.7397934658536,15.7397934658536,0.316078169671727,5000,0,parent_simulation,EfficientESC+
+method,full_budget_A1_balanced,8500,20.4196543571117,20.4196543571117,0.408342377290861,5000,0,parent_simulation,full_budget_A1_balanced
+method,full_budget_A12_balanced,8500,16.6357915173074,16.6357915173074,0.335412485170347,5000,0,parent_simulation,full_budget_A12_balanced
+method,full_budget_A123_balanced,8500,18.1208507402795,18.1208507402795,0.364252631824352,5000,0,parent_simulation,full_budget_A123_balanced
+method,learned_EfficientESC,8500,16.8350680391811,16.8350680391811,0.339112929072903,5000,0,parent_simulation,learned_EfficientESC
+method,EfficientESC+,9000,15.1261788160877,15.1261788160877,0.295132310856548,5000,0,parent_simulation,EfficientESC+
+method,full_budget_A1_balanced,9000,19.9943089611645,19.9943089611645,0.401430339946927,5000,0,parent_simulation,full_budget_A1_balanced
+method,full_budget_A12_balanced,9000,16.0924123398899,16.0924123398899,0.322432811054964,5000,0,parent_simulation,full_budget_A12_balanced
+method,full_budget_A123_balanced,9000,17.6705457873437,17.6705457873437,0.36034947677706,5000,0,parent_simulation,full_budget_A123_balanced
+method,learned_EfficientESC,9000,16.4071234784805,16.4071234784805,0.319041602063782,5000,0,parent_simulation,learned_EfficientESC
+method,EfficientESC+,9500,15.1614628142377,15.1614628142377,0.310624707563639,5000,0,parent_simulation,EfficientESC+
+method,full_budget_A1_balanced,9500,20.1147578578681,20.1147578578681,0.39801799367641,5000,0,parent_simulation,full_budget_A1_balanced
+method,full_budget_A12_balanced,9500,16.4913139306766,16.4913139306766,0.33345920137858,5000,0,parent_simulation,full_budget_A12_balanced
+method,full_budget_A123_balanced,9500,17.8362302624306,17.8362302624306,0.360186079640715,5000,0,parent_simulation,full_budget_A123_balanced
+method,learned_EfficientESC,9500,16.4420383945501,16.4420383945501,0.337164739904925,5000,0,parent_simulation,learned_EfficientESC
+method,EfficientESC+,10000,15.2932522384129,15.2932522384129,0.305726728971184,5000,0,parent_simulation,EfficientESC+
+method,full_budget_A1_balanced,10000,20.3045650845263,20.3045650845263,0.400199478794778,5000,0,parent_simulation,full_budget_A1_balanced
+method,full_budget_A12_balanced,10000,16.751911080275,16.751911080275,0.328133788390795,5000,0,parent_simulation,full_budget_A12_balanced
+method,full_budget_A123_balanced,10000,18.4416518570789,18.4416518570789,0.359342337861181,5000,0,parent_simulation,full_budget_A123_balanced
+method,learned_EfficientESC,10000,16.6953127613948,16.6953127613948,0.32644013117303,5000,0,parent_simulation,learned_EfficientESC
+method,Oracle,500,25.2139797954024,25.2139797954024,0.522746672768747,5000,0,oracle_plus,Oracle
+method,Oracle+,500,20.1185675484794,20.1185675484794,0.409693192830061,5000,0,oracle_plus,Oracle+
+method,Oracle,1000,21.1976553496556,21.1976553496556,0.417024100475275,5000,0,oracle_plus,Oracle
+method,Oracle+,1000,17.3662698779946,17.3662698779946,0.344450551178036,5000,0,oracle_plus,Oracle+
+method,Oracle,1500,19.1773889699052,19.1773889699052,0.388663525864691,5000,0,oracle_plus,Oracle
+method,Oracle+,1500,16.7041569136741,16.7041569136741,0.331006337587625,5000,0,oracle_plus,Oracle+
+method,Oracle,2000,19.2144389963231,19.2144389963231,0.389091673722498,5000,0,oracle_plus,Oracle
+method,Oracle+,2000,16.8650930349226,16.8650930349226,0.341286285594984,5000,0,oracle_plus,Oracle+
+method,Oracle,2500,18.462598729368,18.462598729368,0.373509985310027,5000,0,oracle_plus,Oracle
+method,Oracle+,2500,16.0651102385445,16.0651102385445,0.329090417335786,5000,0,oracle_plus,Oracle+
+method,Oracle,3000,18.4098774923561,18.4098774923561,0.355817289131569,5000,0,oracle_plus,Oracle
+method,Oracle+,3000,16.12552206747,16.12552206747,0.311031417978335,5000,0,oracle_plus,Oracle+
+method,Oracle,3500,17.5651481883592,17.5651481883592,0.350633570614324,5000,0,oracle_plus,Oracle
+method,Oracle+,3500,15.7479301802682,15.7479301802682,0.312986875635749,5000,0,oracle_plus,Oracle+
+method,Oracle,4000,17.3637011917412,17.3637011917412,0.34180884979037,5000,0,oracle_plus,Oracle
+method,Oracle+,4000,15.8016653280749,15.8016653280749,0.303789102543427,5000,0,oracle_plus,Oracle+
+method,Oracle,4500,17.3388187263354,17.3388187263354,0.34857475980985,5000,0,oracle_plus,Oracle
+method,Oracle+,4500,15.8262803510444,15.8262803510444,0.317663472302755,5000,0,oracle_plus,Oracle+
+method,Oracle,5000,16.8488564255957,16.8488564255957,0.340493161136275,5000,0,oracle_plus,Oracle
+method,Oracle+,5000,15.1260495364904,15.1260495364904,0.308019038929408,5000,0,oracle_plus,Oracle+
+method,Oracle,5500,17.0658198841245,17.0658198841245,0.343395089559874,5000,0,oracle_plus,Oracle
+method,Oracle+,5500,15.3668607073125,15.3668607073125,0.308085523714837,5000,0,oracle_plus,Oracle+
+method,Oracle,6000,17.3203862907493,17.3203862907493,0.347174788127222,5000,0,oracle_plus,Oracle
+method,Oracle+,6000,15.6768866902637,15.6768866902637,0.315182899053484,5000,0,oracle_plus,Oracle+
+method,Oracle,6500,17.1724444777255,17.1724444777255,0.351731818375581,5000,0,oracle_plus,Oracle
+method,Oracle+,6500,15.7259672193938,15.7259672193938,0.31411794153314,5000,0,oracle_plus,Oracle+
+method,Oracle,7000,16.9717116286483,16.9717116286483,0.34114123562073,5000,0,oracle_plus,Oracle
+method,Oracle+,7000,15.6142683423482,15.6142683423482,0.309534286187053,5000,0,oracle_plus,Oracle+
+method,Oracle,7500,16.7260514864974,16.7260514864974,0.337499772986791,5000,0,oracle_plus,Oracle
+method,Oracle+,7500,15.3320930264816,15.3320930264816,0.306910890494244,5000,0,oracle_plus,Oracle+
+method,Oracle,8000,16.6494176013708,16.6494176013708,0.318677078662073,5000,0,oracle_plus,Oracle
+method,Oracle+,8000,15.4155559434125,15.4155559434125,0.305119176780105,5000,0,oracle_plus,Oracle+
+method,Oracle,8500,16.6892612166091,16.6892612166091,0.336834466836607,5000,0,oracle_plus,Oracle
+method,Oracle+,8500,15.5948286562723,15.5948286562723,0.312575053209431,5000,0,oracle_plus,Oracle+
+method,Oracle,9000,16.4078819558434,16.4078819558434,0.318066970010733,5000,0,oracle_plus,Oracle
+method,Oracle+,9000,15.1626903064418,15.1626903064418,0.294959415833242,5000,0,oracle_plus,Oracle+
+method,Oracle,9500,16.2139781571378,16.2139781571378,0.33189010510747,5000,0,oracle_plus,Oracle
+method,Oracle+,9500,14.980248989344,14.980248989344,0.305900051134238,5000,0,oracle_plus,Oracle+
+method,Oracle,10000,16.770399116015,16.770399116015,0.329000193614987,5000,0,oracle_plus,Oracle
+method,Oracle+,10000,15.3630231690825,15.3630231690825,0.30714846723217,5000,0,oracle_plus,Oracle+
+criterion,asymptotic,500,15.2538658767632,,,,,population_reference,Asymptotic criterion
+criterion,asymptotic,1000,15.2538658767632,,,,,population_reference,Asymptotic criterion
+criterion,asymptotic,1500,15.2538658767632,,,,,population_reference,Asymptotic criterion
+criterion,asymptotic,2000,15.2538658767632,,,,,population_reference,Asymptotic criterion
+criterion,asymptotic,2500,15.2538658767632,,,,,population_reference,Asymptotic criterion
+criterion,asymptotic,3000,15.2538658767632,,,,,population_reference,Asymptotic criterion
+criterion,asymptotic,3500,15.2538658767632,,,,,population_reference,Asymptotic criterion
+criterion,asymptotic,4000,15.2538658767632,,,,,population_reference,Asymptotic criterion
+criterion,asymptotic,4500,15.2538658767632,,,,,population_reference,Asymptotic criterion
+criterion,asymptotic,5000,15.2538658767632,,,,,population_reference,Asymptotic criterion
+criterion,asymptotic,5500,15.2538658767632,,,,,population_reference,Asymptotic criterion
+criterion,asymptotic,6000,15.2538658767632,,,,,population_reference,Asymptotic criterion
+criterion,asymptotic,6500,15.2538658767632,,,,,population_reference,Asymptotic criterion
+criterion,asymptotic,7000,15.2538658767632,,,,,population_reference,Asymptotic criterion
+criterion,asymptotic,7500,15.2538658767632,,,,,population_reference,Asymptotic criterion
+criterion,asymptotic,8000,15.2538658767632,,,,,population_reference,Asymptotic criterion
+criterion,asymptotic,8500,15.2538658767632,,,,,population_reference,Asymptotic criterion
+criterion,asymptotic,9000,15.2538658767632,,,,,population_reference,Asymptotic criterion
+criterion,asymptotic,9500,15.2538658767632,,,,,population_reference,Asymptotic criterion
+criterion,asymptotic,10000,15.2538658767632,,,,,population_reference,Asymptotic criterion
+criterion,finite,500,20.9861011274728,,,,,population_reference,Finite-sample criterion
+criterion,finite,1000,19.287152179272,,,,,population_reference,Finite-sample criterion
+criterion,finite,1500,18.5929356199435,,,,,population_reference,Finite-sample criterion
+criterion,finite,2000,18.1905356854746,,,,,population_reference,Finite-sample criterion
+criterion,finite,2500,17.9192809572132,,,,,population_reference,Finite-sample criterion
+criterion,finite,3000,17.7201519216291,,,,,population_reference,Finite-sample criterion
+criterion,finite,3500,17.5657079562936,,,,,population_reference,Finite-sample criterion
+criterion,finite,4000,17.4412285724843,,,,,population_reference,Finite-sample criterion
+criterion,finite,4500,17.3380119661578,,,,,population_reference,Finite-sample criterion
+criterion,finite,5000,17.2505383954893,,,,,population_reference,Finite-sample criterion
+criterion,finite,5500,17.1751135503319,,,,,population_reference,Finite-sample criterion
+criterion,finite,6000,17.1091581284701,,,,,population_reference,Finite-sample criterion
+criterion,finite,6500,17.0508087042904,,,,,population_reference,Finite-sample criterion
+criterion,finite,7000,16.998680512985,,,,,population_reference,Finite-sample criterion
+criterion,finite,7500,16.9517198167159,,,,,population_reference,Finite-sample criterion
+criterion,finite,8000,16.9091084181218,,,,,population_reference,Finite-sample criterion
+criterion,finite,8500,16.8701998523494,,,,,population_reference,Finite-sample criterion
+criterion,finite,9000,16.8344755349147,,,,,population_reference,Finite-sample criterion
+criterion,finite,9500,16.8015138806451,,,,,population_reference,Finite-sample criterion
+criterion,finite,10000,16.7709680870012,,,,,population_reference,Finite-sample criterion
