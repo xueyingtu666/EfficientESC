@@ -1,7 +1,6 @@
 # EfficientESC
 
-R code and simulation results for **Designing experimental selection correction
-with multiple secondary outcomes**.
+This repository contains the R code and simulation results for our ICLR 2027 paper entitled **"Designing experimental selection correction with multiple secondary outcomes"**.
 
 EfficientESC uses observational data and a randomized pilot to choose which
 secondary outcomes to measure and how to assign treatment in the main
